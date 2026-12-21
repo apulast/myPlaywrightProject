@@ -1,0 +1,61 @@
+{
+  "name": "enterprise-playwright-framework",
+  "version": "1.0.0",
+  "description": "Enterprise-grade Playwright automation framework with POM, Excel-driven data, and Allure reporting",
+  "author": "",
+  "license": "MIT",
+  "scripts": {
+    "pretest": "npm run data:generate",
+    "data:generate": "ts-node scripts/generateTestData.ts",
+    "test": "cross-env ENV=qa playwright test",
+    "test:headed": "cross-env ENV=qa playwright test --headed",
+    "test:chromium": "cross-env ENV=qa playwright test --project=chromium",
+    "test:firefox": "cross-env ENV=qa playwright test --project=firefox",
+    "test:webkit": "cross-env ENV=qa playwright test --project=webkit",
+    "test:smoke": "cross-env ENV=qa playwright test --grep @smoke",
+    "test:regression": "cross-env ENV=qa playwright test --grep @regression",
+    "test:qa": "cross-env ENV=qa playwright test",
+    "test:staging": "cross-env ENV=staging playwright test",
+    "test:prod": "cross-env ENV=prod playwright test",
+    "test:debug": "cross-env ENV=qa PWDEBUG=1 playwright test",
+    "test:ui": "cross-env ENV=qa playwright test --ui",
+    "report:allure": "allure generate ./allure-results --clean -o ./allure-report && allure open ./allure-report",
+    "report:allure:generate": "allure generate ./allure-results --clean -o ./allure-report",
+    "report:allure:open": "allure open ./allure-report",
+    "report:html": "playwright show-report",
+    "clean": "rimraf allure-results allure-report playwright-report test-results logs",
+    "codegen": "playwright codegen",
+    "lint": "eslint . --ext .ts",
+    "format": "prettier --write \"**/*.{ts,json,md}\""
+  },
+  "keywords": [
+    "playwright",
+    "typescript",
+    "pom",
+    "allure",
+    "excel",
+    "automation",
+    "e2e"
+  ],
+  "devDependencies": {
+    "@playwright/test": "^1.48.0",
+    "@types/node": "^22.7.0",
+    "@typescript-eslint/eslint-plugin": "^8.8.0",
+    "@typescript-eslint/parser": "^8.8.0",
+    "allure-commandline": "^2.30.0",
+    "allure-playwright": "^3.0.0",
+    "cross-env": "^7.0.3",
+    "docx": "^9.7.1",
+    "eslint": "^8.57.0",
+    "mammoth": "^1.12.3",
+    "prettier": "^3.3.3",
+    "rimraf": "^6.0.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.6.0"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "exceljs": "^4.4.0",
+    "winston": "^3.14.2"
+  }
+}

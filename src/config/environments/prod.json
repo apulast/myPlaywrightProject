@@ -1,0 +1,11 @@
+{
+  "name": "prod",
+  "baseUrl": "https://www.saucedemo.com",
+  "apiBaseUrl": "https://www.saucedemo.com/api",
+  "timeouts": {
+    "action": 20000,
+    "navigation": 40000,
+    "expect": 15000
+  },
+  "retries": 0
+}

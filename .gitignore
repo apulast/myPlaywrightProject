@@ -1,0 +1,51 @@
+# Dependencies
+node_modules/
+dist/
+
+# Playwright
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+
+# Allure
+/allure-results/
+/allure-report/
+.allure/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Environment
+.env
+.env.local
+*.env.local
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Downloads / temp artifacts
+/downloads/
+/temp/
+
+# Excel lock files
+~$*.xlsx
+
+# Personal knowledge docs and learning plans stay local (not pushed to GitHub)
+/knowledge-repo/
+
+# Office lock files
+~$*
+
+# Playwright auth state (Week 2)
+/.auth/
+
+

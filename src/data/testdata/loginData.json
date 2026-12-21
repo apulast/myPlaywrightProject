@@ -1,0 +1,76 @@
+{
+  "Login": [
+    {
+      "testCase": "TC_LOGIN_01",
+      "username": "standard_user",
+      "password": "secret_sauce",
+      "expectedResult": "success",
+      "expectedError": "",
+      "run": true
+    },
+    {
+      "testCase": "TC_LOGIN_02",
+      "username": "locked_out_user",
+      "password": "secret_sauce",
+      "expectedResult": "failure",
+      "expectedError": "Epic sadface: Sorry, this user has been locked out.",
+      "run": true
+    },
+    {
+      "testCase": "TC_LOGIN_03",
+      "username": "standard_user",
+      "password": "wrong_password",
+      "expectedResult": "failure",
+      "expectedError": "Epic sadface: Username and password do not match any user in this service",
+      "run": true
+    },
+    {
+      "testCase": "TC_LOGIN_04",
+      "username": "",
+      "password": "secret_sauce",
+      "expectedResult": "failure",
+      "expectedError": "Epic sadface: Username is required",
+      "run": true
+    },
+    {
+      "testCase": "TC_LOGIN_05",
+      "username": "standard_user",
+      "password": "",
+      "expectedResult": "failure",
+      "expectedError": "Epic sadface: Password is required",
+      "run": true
+    },
+    {
+      "testCase": "TC_LOGIN_06",
+      "username": "problem_user",
+      "password": "secret_sauce",
+      "expectedResult": "success",
+      "expectedError": "",
+      "run": false
+    }
+  ],
+  "Checkout": [
+    {
+      "testCase": "TC_CHECKOUT_01",
+      "username": "standard_user",
+      "password": "secret_sauce",
+      "product": "Sauce Labs Backpack",
+      "firstName": "Alex",
+      "lastName": "Smith",
+      "postalCode": "10001",
+      "expectedConfirmation": "Thank you for your order!",
+      "run": true
+    },
+    {
+      "testCase": "TC_CHECKOUT_02",
+      "username": "standard_user",
+      "password": "secret_sauce",
+      "product": "Sauce Labs Bike Light",
+      "firstName": "Jordan",
+      "lastName": "Lee",
+      "postalCode": "94107",
+      "expectedConfirmation": "Thank you for your order!",
+      "run": true
+    }
+  ]
+}

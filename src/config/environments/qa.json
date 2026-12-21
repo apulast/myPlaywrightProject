@@ -1,0 +1,11 @@
+{
+  "name": "qa",
+  "baseUrl": "https://www.saucedemo.com",
+  "apiBaseUrl": "https://www.saucedemo.com/api",
+  "timeouts": {
+    "action": 15000,
+    "navigation": 30000,
+    "expect": 10000
+  },
+  "retries": 1
+}
