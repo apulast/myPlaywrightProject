@@ -48,4 +48,5 @@ Thumbs.db
 # Playwright auth state (Week 2)
 /.auth/
 
-
+/scripts/*
+!/scripts/generateTestData.ts
